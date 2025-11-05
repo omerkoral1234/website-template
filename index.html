@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[COMPANY NAME] - Professional Garage Door Repair & Installation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-door-open"></i>
+                    <span>[COMPANY NAME]</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#testimonials">Testimonials</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="nav-cta">
+                    <a href="tel:[PHONE-NUMBER]" class="phone-link">
+                        <i class="fas fa-phone"></i> [PHONE NUMBER]
+                    </a>
+                    <button class="btn-primary" onclick="scrollToForm()">Get Free Quote</button>
+                </div>
+                <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <i class="fas fa-door-open"></i>
+                <span>[COMPANY NAME]</span>
+            </div>
+            <button class="close-menu" onclick="toggleMobileMenu()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#home" onclick="toggleMobileMenu()">Home</a>
+            <a href="#services" onclick="toggleMobileMenu()">Services</a>
+            <a href="#testimonials" onclick="toggleMobileMenu()">Testimonials</a>
+            <a href="#about" onclick="toggleMobileMenu()">About</a>
+            <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+        </div>
+        <div class="mobile-menu-cta">
+            <a href="tel:[PHONE-NUMBER]" class="btn-secondary">
+                <i class="fas fa-phone"></i> Call Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>5 Star Rated Service</span>
+                </div>
+                <h1>Professional Garage Door Repair & Installation</h1>
+                <p class="hero-subtitle">Your Trusted Partner for Fast, Reliable Garage Door Solutions</p>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Same-Day Service</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Licensed & Insured</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>24/7 Emergency Service</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <button class="btn-primary btn-large" onclick="scrollToForm()">
+                        <i class="fas fa-calculator"></i> Get Free Quote
+                    </button>
+                    <a href="tel:[PHONE-NUMBER]" class="btn-secondary btn-large">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">1800+</div>
+                        <div class="stat-label">Satisfied Customers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Satisfaction Guaranteed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section class="quote-section" id="quote">
+        <div class="container">
+            <div class="quote-wrapper">
+                <div class="quote-info">
+                    <h2>Request A Free Quote</h2>
+                    <div class="discount-badge">
+                        <i class="fas fa-tag"></i>
+                        <span>10% Off for New Customers!</span>
+                    </div>
+                    <p>Get a free, no-obligation estimate for your garage door service. Our experts will assess your needs and provide competitive pricing.</p>
+                    <div class="quote-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>Free On-Site Inspection</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>Transparent Pricing</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>No Hidden Fees</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check"></i>
+                            <span>Quick Response Time</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="quote-form-container">
+                    <form class="quote-form" id="quoteForm">
+                        <h3>Get Your Free Quote Today</h3>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="repair">Garage Door Repair</option>
+                                <option value="installation">New Door Installation</option>
+                                <option value="opener">Opener Repair/Installation</option>
+                                <option value="spring">Spring Replacement</option>
+                                <option value="maintenance">Maintenance Service</option>
+                                <option value="emergency">Emergency Service</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Service Address</label>
+                            <input type="text" id="address" name="address" placeholder="123 Main Street, City, State">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Details</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your garage door needs..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Request Free Quote
+                        </button>
+                        <p class="form-note">We'll respond within 1 hour during business hours</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2>Fast & Affordable Garage Door Repairs!</h2>
+                <p>Our licensed technicians deliver same-day service you can trust. We handle repairs, installations, tune-ups, replacements, and everything in between—fast, friendly, and affordable.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Garage Door Repair</h3>
+                    <p>Expert repair services for all types of garage door issues, from broken springs to damaged panels.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Same-day service available</li>
+                        <li><i class="fas fa-check"></i> All brands serviced</li>
+                        <li><i class="fas fa-check"></i> Warranty on parts & labor</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-door-closed"></i>
+                    </div>
+                    <h3>Door Installation</h3>
+                    <p>Professional installation of new garage doors with a wide selection of styles and materials.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Free consultation</li>
+                        <li><i class="fas fa-check"></i> Custom designs available</li>
+                        <li><i class="fas fa-check"></i> Energy-efficient options</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Opener Services</h3>
+                    <p>Installation, repair, and maintenance of garage door openers from all major manufacturers.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Smart opener installation</li>
+                        <li><i class="fas fa-check"></i> Remote programming</li>
+                        <li><i class="fas fa-check"></i> Safety sensor checks</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Spring Replacement</h3>
+                    <p>Fast and safe replacement of broken torsion and extension springs.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> High-quality springs</li>
+                        <li><i class="fas fa-check"></i> Safety inspection included</li>
+                        <li><i class="fas fa-check"></i> Lifetime warranty available</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Maintenance Service</h3>
+                    <p>Preventive maintenance to keep your garage door running smoothly year-round.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Complete inspection</li>
+                        <li><i class="fas fa-check"></i> Lubrication & adjustment</li>
+                        <li><i class="fas fa-check"></i> Safety feature testing</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Emergency Service</h3>
+                    <p>24/7 emergency garage door repair services when you need us most.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Available 24/7</li>
+                        <li><i class="fas fa-check"></i> Rapid response time</li>
+                        <li><i class="fas fa-check"></i> No extra fees</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>Why Choose [COMPANY NAME]?</h2>
+                <p>When it comes to your garage door, you need a reliable and efficient team to handle the job. Here's why choosing us is the best decision you can make:</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Prompt And Professional</h3>
+                    <p>We understand that a malfunctioning garage door can disrupt your daily routine. That's why we prioritize prompt services, arrive at your location on time, and are equipped with the necessary tools to accomplish the job right.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Highly Skilled Technicians</h3>
+                    <p>Our technicians are highly skilled and certified, capable of handling various garage door makes and models. They stay updated with the current industry trends to ensure your garage door receives the best care.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>At [COMPANY NAME], there are no hidden charges or surprises in the bill. We offer upfront and transparent pricing, providing a detailed estimate before starting any work.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Licensed & Insured</h3>
+                    <p>We are fully licensed and insured, giving you peace of mind that your property is protected and the work meets all safety and quality standards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-thumbs-up"></i>
+                    </div>
+                    <h3>Satisfaction Guaranteed</h3>
+                    <p>Your satisfaction is our top priority. We stand behind our work with a comprehensive warranty and guarantee that you'll be completely happy with the results.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-phone-volume"></i>
+                    </div>
+                    <h3>24/7 Availability</h3>
+                    <p>Garage door emergencies don't wait for business hours. We're available around the clock to handle your urgent repair needs, day or night.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>Trusted by Thousands of Satisfied Customers</h2>
+                <p>Don't just take our word for it—see what our customers have to say about our services!</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>John Smith</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-date">January 28, 2025</span>
+                        </div>
+                        <div class="google-badge">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">I called [COMPANY NAME] when my garage spring broke unexpectedly. They arrived the same day, and the technician was very friendly and professional. The repair was done quickly and at a fair price. Highly recommend!</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Johnson</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-date">January 25, 2025</span>
+                        </div>
+                        <div class="google-badge">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">[COMPANY NAME] replaced my old, noisy garage door with a sleek, modern one and the results were fantastic. The team arrived on time, walked me through the process, and completed the installation professionally. Love my new door!</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Michael Brown</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-date">January 22, 2025</span>
+                        </div>
+                        <div class="google-badge">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">This was my second time hiring [COMPANY NAME] and, once again, they didn't disappoint. Their team is always punctual, honest, and knowledgeable. They fixed my garage door opener issue in no time. Best service in town!</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Emily Davis</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-date">January 20, 2025</span>
+                        </div>
+                        <div class="google-badge">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">I had a garage emergency late at night and wasn't sure who to call. [COMPANY NAME] answered immediately and had a technician at my place in under an hour. Professional, efficient, and reasonably priced. Thank you!</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Robert Wilson</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-date">January 18, 2025</span>
+                        </div>
+                        <div class="google-badge">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Outstanding service from start to finish! The technician explained everything clearly and gave me options for my budget. The work was completed efficiently and my garage door works perfectly now. 5 stars!</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Jennifer Martinez</h4>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-date">January 15, 2025</span>
+                        </div>
+                        <div class="google-badge">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">I'm extremely satisfied with the maintenance service I received. The technician was thorough, cleaned up afterward, and even gave me tips on keeping my garage door in great condition. Will definitely use them again!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials Section -->
+    <section class="video-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Video Reviews</span>
+                <h2>What Our Satisfied Clients Are Saying</h2>
+                <p>Watch real customers share their experiences with our garage door services</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Customer Testimonial Video #1</p>
+                    </div>
+                    <div class="video-info">
+                        <h4>Amazing Service Experience</h4>
+                        <p>See how we helped the Anderson family with their garage door emergency</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Customer Testimonial Video #2</p>
+                    </div>
+                    <div class="video-info">
+                        <h4>Professional Installation</h4>
+                        <p>Watch the complete transformation of a residential garage door installation</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>Customer Testimonial Video #3</p>
+                    </div>
+                    <div class="video-info">
+                        <h4>Quick Repair Service</h4>
+                        <p>Learn how we fixed a broken spring in under an hour</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>We Work With All Major Garage Door Brands</h2>
+                <p>Our technicians are trained and certified to service all leading garage door manufacturers</p>
+            </div>
+            <div class="brands-grid">
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Chamberlain</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>LiftMaster</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Genie</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Clopay</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Amarr</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Wayne Dalton</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Overhead Door</span>
+                    </div>
+                </div>
+                <div class="brand-card">
+                    <div class="brand-placeholder">
+                        <i class="fas fa-industry"></i>
+                        <span>Raynor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Contact Us Today for Expert Garage Door Repairs</h2>
+                <p>Don't let a malfunctioning garage door disrupt your life any longer. Contact [COMPANY NAME] now for expert solutions and professional services. Whether it's a residential or commercial garage door, we are here to serve you with excellence.</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large" onclick="scrollToForm()">
+                        <i class="fas fa-calculator"></i> Request Free Quote
+                    </button>
+                    <a href="tel:[PHONE-NUMBER]" class="btn-secondary btn-large">
+                        <i class="fas fa-phone"></i> Call [PHONE NUMBER]
+                    </a>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Address</strong>
+                            <p>[STREET ADDRESS]<br>[CITY, STATE ZIP]</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p>[EMAIL ADDRESS]</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Business Hours</strong>
+                            <p>Mon-Fri: 7:00 AM - 8:00 PM<br>Sat-Sun: 8:00 AM - 6:00 PM<br>Emergency: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-door-open"></i>
+                        <span>[COMPANY NAME]</span>
+                    </div>
+                    <p>Your trusted partner for professional garage door repair, installation, and maintenance services. Serving the community with excellence for over 15 years.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">Garage Door Repair</a></li>
+                        <li><a href="#services">Door Installation</a></li>
+                        <li><a href="#services">Opener Services</a></li>
+                        <li><a href="#services">Spring Replacement</a></li>
+                        <li><a href="#services">Maintenance</a></li>
+                        <li><a href="#services">Emergency Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:[PHONE-NUMBER]">[PHONE NUMBER]</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:[EMAIL]">[EMAIL ADDRESS]</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>[STREET ADDRESS]<br>[CITY, STATE ZIP]</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 [COMPANY NAME]. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
